@@ -19,4 +19,8 @@ The integration should work with most alarm systems that use the Visonic-GO or B
 ## Important Notice
 This integration uses an **undocumented REST API** and is **not officially supported** by Visonic, Bentel, or Tyco.
 
+> This project is a fork of And3rsL/VisonicAlarm-for-Hassio.  
+> All changes are generated using AI tools (ChatGPT & Claude).
+
+
 Use at your own risk.
